@@ -1,0 +1,85 @@
+site_name: Your Name - Computer Science Educator
+site_description: Personal website and blog for computer science teaching
+site_author: Your Name
+site_url: https://yourdomain.com
+
+theme:
+  name: material
+  logo: assets/images/avatar.jpg  # Add your photo here
+  favicon: assets/images/avatar.jpg
+  palette:
+    # Dark mode (default)
+    - scheme: slate
+      primary: indigo
+      accent: light blue
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+    # Light mode
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.tracking
+    - toc.integrate
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+
+nav:
+  - Home: index.md
+  - About: about.md
+  - Teaching:
+      - Overview: teaching/index.md
+      - Courses: teaching/courses.md
+      - Resources: teaching/resources.md
+  - Projects: projects.md
+  - Blog:
+      - All Posts: blog/index.md
+  - Contact: contact.md
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.superfences
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+  - admonition
+  - pymdownx.details
+  - attr_list
+  - md_in_html
+  - meta
+  - toc:
+      permalink: 🔗
+
+plugins:
+  - search
+  - tags
+
+copyright: Copyright &copy; 2026 Your Name. All rights reserved.
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/yourusername
+      name: GitHub
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/in/yourprofile
+      name: LinkedIn
+    - icon: fontawesome/brands/twitter
+      link: https://twitter.com/yourhandle
+      name: Twitter
+    - icon: fontawesome/solid/envelope
+      link: mailto:your.email@example.com
+      name: Email
